@@ -1,8 +1,8 @@
 // ============================================================
 // 👇 REMPLACEZ CES DEUX LIGNES PAR VOS VRAIES DONNÉES
 // ============================================================
-const SUPABASE_URL = "https://votre-projet.supabase.co";   // ← Project URL
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6..."; // ← clé anon public
+const SUPABASE_URL = "https://imdzzgddztzvtehqrcmu.supabase.co";   // ← Project URL
+const SUPABASE_ANON_KEY = "sb_publishable_HNqA5vql1ByTg605I0GZtg_pS1UalsN"; // ← clé anon public
 // ============================================================
 
 async function heartbeat() {
