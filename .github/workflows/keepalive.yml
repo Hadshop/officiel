@@ -1,0 +1,19 @@
+name: Keepalive Workflow
+on:
+  schedule:
+    # S'exécute tous les lundis à 00:00 UTC pour vérifier l'activité
+    - cron: "0 0 * * 1"
+  workflow_dispatch: # Permet également de le déclencher manuellement
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # C'est l'étape clé : elle vérifie l'heure du dernier commit, si elle dépasse 45 jours (par défaut),
+      # elle fera automatiquement un petit commit ou un appel API pour maintenir le dépôt actif
+      - uses: gautamkrishnar/keepalive-workflow@v2
