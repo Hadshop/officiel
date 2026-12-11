@@ -1,19 +1,24 @@
-name: Keepalive Workflow
+name: Maintien de l'activité GitHub
 on:
   schedule:
-    # S'exécute tous les lundis à 00:00 UTC pour vérifier l'activité
-    - cron: "0 0 * * 1"
-  workflow_dispatch: # Permet également de le déclencher manuellement
-
-permissions:
-  actions: write
-  contents: write
+    - cron: "0 0 1 * *" # S'exécute le 1er de chaque mois
+  workflow_dispatch: # Permet de le lancer manuellement
 
 jobs:
   keepalive:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      # C'est l'étape clé : elle vérifie l'heure du dernier commit, si elle dépasse 45 jours (par défaut),
-      # elle fera automatiquement un petit commit ou un appel API pour maintenir le dépôt actif
-      - uses: gautamkrishnar/keepalive-workflow@v2
+      - name: Cloner le dépôt
+        uses: actions/checkout@v4
+
+      - name: Mettre à jour le fichier d'activité
+        run: |
+          echo "Dernière activité : $(date -u)" > activity.txt
+
+      - name: Sauvegarder sur GitHub
+        run: |
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+          git add activity.txt
+          git commit -m "Bot: maintien de l'activité du dépôt"
+          git push
