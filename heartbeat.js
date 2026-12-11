@@ -2,7 +2,7 @@
 // 👇 REMPLACEZ CES DEUX LIGNES PAR VOS VRAIES DONNÉES
 // ============================================================
 const SUPABASE_URL = "https://imdzzgddztzvtehqrcmu.supabase.co";   // ← Project URL
-const SUPABASE_ANON_KEY = "sb_publishable_HNqA5vql1ByTg605I0GZtg_pS1UalsN"; // ← clé anon public
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImltZHp6Z2RkenR6dnRlaHFyY211Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMxNjk5NzMsImV4cCI6MjEwODc0NTk3M30.vU49y12XOXRDef0FQXF7RFLh5zQheVG8Vp9qQb7n46U"; // ← clé anon public
 // ============================================================
 
 async function heartbeat() {
