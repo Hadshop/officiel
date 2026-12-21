@@ -1,6 +1,6 @@
 // Configuration Supabase
-const SUPABASE_URL = "https://imdzzgddztzvtehqrcmu.supabase.co";
-const SUPABASE_KEY = "sb_publishable_HNqA5vql1ByTg605I0GZtg_pS1UalsN";
+const SUPABASE_URL = "https://atvmyiylkhwlcfciufhm.supabase.co";
+const SUPABASE_KEY = "sb_publishable_QcyXS0iWX0OREAM5hxHRcA_iZWR75GF";
 
 // Client Supabase (chargé via CDN dans les pages HTML)
 // On utilise window.supabase.createClient
