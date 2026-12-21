@@ -10,9 +10,9 @@ jobs:
     steps:
       - name: Envoyer la requête à Supabase
         run: |
-          curl -X POST "https://imdzzgddztzvtehqrcmu.supabase.co/rest/v1/heartbeat" \
-          -H "apikey: sb_publishable_HNqA5vql1ByTg605I0GZtg_pS1UalsN" \
-          -H "Authorization: Bearer sb_publishable_HNqA5vql1ByTg605I0GZtg_pS1UalsN" \
+          curl -X POST "https://atvmyiylkhwlcfciufhm.supabase.co/rest/v1/heartbeat" \
+          -H "apikey: sb_publishable_QcyXS0iWX0OREAM5hxHRcA_iZWR75GF" \
+          -H "Authorization: Bearer sb_publishable_QcyXS0iWX0OREAM5hxHRcA_iZWR75GF" \
           -H "Content-Type: application/json" \
           -H "Prefer: resolution=merge-duplicates,return=minimal" \
           -d "{\"id\": 1, \"last_update\": \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\"}"
